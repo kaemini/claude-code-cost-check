@@ -10,8 +10,11 @@ was routine work that a cheaper open model could have done.
 ## Run it
 
 ```bash
+curl -O https://raw.githubusercontent.com/kaemini/claude-code-cost-check/main/measure.py
 python3 measure.py
 ```
+
+Read the file first if you like; it is one short Python file with no dependencies.
 
 Options:
 
